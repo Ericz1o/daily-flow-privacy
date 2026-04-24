@@ -1,201 +1,267 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily Flow - Privacy Policy</title>
-<style>
-  :root { color-scheme: light dark; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 2rem 1.25rem 4rem;
-    line-height: 1.7;
-    color: #222;
-    background: #fafafa;
-  }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e8e8e8; background: #121212; }
-    a { color: #7cb0ff; }
-    hr { border-color: #333; }
-  }
-  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
-  h2 { font-size: 1.25rem; margin-top: 2.5rem; border-bottom: 1px solid #ddd; padding-bottom: 0.35rem; }
-  @media (prefers-color-scheme: dark) { h2 { border-color: #333; } }
-  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
-  .effective { color: #888; font-size: 0.9rem; margin-top: 0; }
-  .lang-nav { margin: 1.25rem 0 2rem; font-size: 0.95rem; }
-  .lang-nav a { margin-right: 0.75rem; }
-  ul { padding-left: 1.25rem; }
-  li { margin-bottom: 0.35rem; }
-  hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Flow · 隐私政策 / Privacy Policy / プライバシーポリシー / 개인정보처리방침</title>
+  <style>
+    :root {
+      --paper: #f4efe4;
+      --ink: #2b2a26;
+      --pine: #4b6b52;
+      --rule: #d9d1bf;
+      --muted: #6b665b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Noto Serif SC", serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .brand {
+      font-size: 14px;
+      letter-spacing: 0.3em;
+      color: var(--pine);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-weight: 500;
+      font-size: 28px;
+      margin: 0 0 16px;
+      letter-spacing: 0.05em;
+    }
+    nav.lang {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    nav.lang button {
+      background: none;
+      border: 1px solid var(--rule);
+      color: var(--muted);
+      padding: 6px 18px;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      letter-spacing: 0.1em;
+      transition: all 0.2s;
+    }
+    nav.lang button + button { border-left: none; }
+    nav.lang button.active {
+      background: var(--pine);
+      color: var(--paper);
+      border-color: var(--pine);
+    }
+    nav.lang button:hover:not(.active) { color: var(--ink); }
+    section { display: none; }
+    section.active { display: block; }
+    h2 {
+      font-weight: 500;
+      font-size: 18px;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      color: var(--pine);
+    }
+    p, li { font-size: 15px; color: var(--ink); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      text-align: center;
+    }
+    a { color: var(--pine); text-decoration: none; border-bottom: 1px solid var(--rule); }
+    a:hover { border-bottom-color: var(--pine); }
+  </style>
 </head>
 <body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Daily Flow · 每日饮水</div>
+      <h1 id="title">隐私政策</h1>
+      <nav class="lang">
+        <button data-lang="zh" class="active">中文</button>
+        <button data-lang="en">English</button>
+        <button data-lang="ja">日本語</button>
+        <button data-lang="ko">한국어</button>
+      </nav>
+    </header>
 
-<h1>Daily Flow — Privacy Policy</h1>
-<p class="effective">Effective date: April 24, 2026</p>
-<nav class="lang-nav">
-  <a href="#zh">简体中文</a>
-  <a href="#en">English</a>
-  <a href="#ja">日本語</a>
-  <a href="#ko">한국어</a>
-</nav>
+    <!-- 中文 -->
+    <section id="zh" class="active">
+      <p>Daily Flow（以下简称「本应用」）尊重并保护所有用户的个人隐私。本隐私政策说明我们如何处理您在使用本应用时产生的数据。</p>
 
-<!-- ============ 简体中文 ============ -->
-<section id="zh" lang="zh-Hans">
-<h2>隐私政策（简体中文）</h2>
+      <h2>我们收集的信息</h2>
+      <p>本应用不会主动收集、上传或共享您的任何个人信息。本应用不联网运行，所有数据仅保存在您的设备本地。</p>
 
-<h3>概述</h3>
-<p>Daily Flow 是一款本地饮水记录 App。我们不收集、不上传、不存储任何用户的个人数据到远程服务器。本 App 不联网运行。</p>
+      <h2>HealthKit 健康数据</h2>
+      <ul>
+        <li>若您开启「同步到 Apple 健康」，本应用仅将您每次的饮水量（毫升）作为一条「水摄入」记录写入「健康」App。</li>
+        <li>本应用不会读取您在「健康」中的任何数据。</li>
+        <li>您可以随时在系统「设置 → 隐私与安全性 → 健康 → Daily Flow」中撤销授权。</li>
+        <li>健康数据绝不会被用于第三方广告或营销用途。</li>
+      </ul>
 
-<h3>我们收集的数据</h3>
-<p><strong>无。</strong>Daily Flow 不收集任何个人身份信息、使用数据或设备标识。App 内不含第三方 SDK、不含分析工具、不含广告。</p>
+      <h2>本地存储</h2>
+      <p>饮水记录、每日目标和提醒设置通过 iOS UserDefaults 保存在您的设备本地。您卸载本应用后，这些数据将被一并删除。</p>
 
-<h3>本地存储</h3>
-<ul>
-  <li>您的饮水记录、每日目标、提醒设置仅保存在您设备的本地存储（iOS UserDefaults）中。</li>
-  <li>这些数据随 iOS 系统备份机制（iCloud 备份，如您启用）一同保存在您的个人账户下，我们无法访问。</li>
-  <li>您卸载 App 即可删除本 App 产生的所有本地数据。</li>
-</ul>
+      <h2>通知</h2>
+      <p>本应用使用本地通知提醒您按时喝水。所有通知在您的设备本地生成，不经过任何服务器。</p>
 
-<h3>Apple 健康（HealthKit）</h3>
-<ul>
-  <li>如您开启"同步到 Apple 健康"功能，App 会在您每次添加饮水记录时，将数据写入您设备上的"健康"App。</li>
-  <li>写入的数据归您本人所有，由 Apple 健康管理，受 iOS 系统权限保护。我们不会也无法读取、上传、或以任何形式访问这些数据的副本。</li>
-  <li>您可随时在 iOS "设置 → 隐私与安全性 → 健康 → Daily Flow" 中撤销授权。</li>
-</ul>
+      <h2>第三方服务</h2>
+      <p>本应用不集成任何第三方分析、广告或追踪 SDK。</p>
 
-<h3>通知</h3>
-<p>如您授权通知，App 会根据您设置的时间在本地发送喝水提醒。不涉及任何远程推送或服务器。</p>
+      <h2>儿童隐私</h2>
+      <p>本应用不面向 13 岁以下儿童，亦不会故意收集儿童信息。</p>
 
-<h3>儿童隐私</h3>
-<p>本 App 不面向 13 岁以下儿童。由于我们不收集任何数据，也不存在针对儿童的数据收集行为。</p>
+      <h2>联系我们</h2>
+      <p>如对本政策有任何疑问，请联系：<a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a></p>
+    </section>
 
-<h3>政策变更</h3>
-<p>如本政策有更新，我们会修改本页面并更新"生效日期"。重大变更会在 App 内显著提示。</p>
+    <!-- English -->
+    <section id="en">
+      <p>Daily Flow (the “App”) respects and protects the privacy of all users. This Privacy Policy describes how we handle data generated when you use the App.</p>
 
-<h3>联系方式</h3>
-<p>如有任何疑问或请求，请发送邮件至：<a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a></p>
-</section>
+      <h2>Information We Collect</h2>
+      <p>The App does not actively collect, upload, or share any personal information. The App does not connect to the internet; all data is stored only on your device.</p>
 
-<hr>
+      <h2>HealthKit Data</h2>
+      <ul>
+        <li>If you enable “Sync to Apple Health”, the App writes each water intake amount (in milliliters) as a single Water entry to the Health app.</li>
+        <li>The App does not read any of your Health data.</li>
+        <li>You may revoke access at any time via Settings → Privacy &amp; Security → Health → Daily Flow.</li>
+        <li>Health data is never used for third-party advertising or marketing.</li>
+      </ul>
 
-<!-- ============ English ============ -->
-<section id="en" lang="en">
-<h2>Privacy Policy (English)</h2>
+      <h2>Local Storage</h2>
+      <p>Water records, daily goal, and reminder settings are stored locally on your device via iOS UserDefaults. When you uninstall the App, this data is removed with it.</p>
 
-<h3>Overview</h3>
-<p>Daily Flow is a local water-tracking app. We do not collect, transmit, or store any user data on remote servers. The app does not connect to the internet.</p>
+      <h2>Notifications</h2>
+      <p>The App uses local notifications to remind you to drink water. All notifications are generated on-device and do not traverse any server.</p>
 
-<h3>Data We Collect</h3>
-<p><strong>None.</strong> Daily Flow collects no personally identifiable information, usage data, or device identifiers. The app contains no third-party SDKs, analytics, or advertising.</p>
+      <h2>Third-Party Services</h2>
+      <p>The App does not integrate any third-party analytics, advertising, or tracking SDKs.</p>
 
-<h3>Local Storage</h3>
-<ul>
-  <li>Your water records, daily goal, and reminder settings are stored only in your device's local storage (iOS UserDefaults).</li>
-  <li>This data may be included in your personal iOS backups (iCloud Backup if enabled), under your own account. We have no access to it.</li>
-  <li>Uninstalling the app removes all local data it created.</li>
-</ul>
+      <h2>Children’s Privacy</h2>
+      <p>The App is not directed to children under 13 and does not knowingly collect information from children.</p>
 
-<h3>Apple Health (HealthKit)</h3>
-<ul>
-  <li>If you enable "Sync to Apple Health", the app writes each water entry to the Health app on your device.</li>
-  <li>This data belongs to you, is managed by Apple Health, and is protected by iOS system permissions. We do not and cannot read, upload, or otherwise access a copy of this data.</li>
-  <li>You can revoke authorization at any time via iOS Settings → Privacy &amp; Security → Health → Daily Flow.</li>
-</ul>
+      <h2>Contact</h2>
+      <p>Questions about this policy? Email <a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a></p>
+    </section>
 
-<h3>Notifications</h3>
-<p>If you grant notification permission, the app schedules local reminders based on your chosen times. No remote push or servers are involved.</p>
+    <!-- 日本語 -->
+    <section id="ja">
+      <p>Daily Flow（以下「本アプリ」）は、すべてのユーザーのプライバシーを尊重し保護します。本プライバシーポリシーは、本アプリのご利用に伴って発生するデータの取り扱いについて説明します。</p>
 
-<h3>Children's Privacy</h3>
-<p>This app is not directed to children under 13. As we collect no data, there is no child-targeted data collection.</p>
+      <h2>収集する情報</h2>
+      <p>本アプリは、お客様の個人情報を能動的に収集・送信・共有することはありません。本アプリはインターネットに接続せず、すべてのデータはお客様の端末内にのみ保存されます。</p>
 
-<h3>Changes to This Policy</h3>
-<p>If this policy changes, we will update this page and the "Effective date". Material changes will be surfaced in the app.</p>
+      <h2>HealthKit データ</h2>
+      <ul>
+        <li>「Apple ヘルスケアと同期」を有効にした場合、本アプリは飲水量（ミリリットル）を 1 件の「水分」記録としてヘルスケア App に書き込みます。</li>
+        <li>本アプリはヘルスケアのデータを読み取りません。</li>
+        <li>「設定 → プライバシーとセキュリティ → ヘルスケア → Daily Flow」からいつでも権限を取り消せます。</li>
+        <li>ヘルスケアデータを第三者の広告・マーケティング目的で使用することは一切ありません。</li>
+      </ul>
 
-<h3>Contact</h3>
-<p>For questions or requests, email: <a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a></p>
-</section>
+      <h2>ローカル保存</h2>
+      <p>飲水記録、1 日の目標量、リマインダー設定は iOS UserDefaults を介して端末内にのみ保存されます。本アプリを削除すると、これらのデータも同時に削除されます。</p>
 
-<hr>
+      <h2>通知</h2>
+      <p>本アプリは、飲水を促すためにローカル通知を使用します。すべての通知は端末内で生成され、サーバーを経由しません。</p>
 
-<!-- ============ 日本語 ============ -->
-<section id="ja" lang="ja">
-<h2>プライバシーポリシー（日本語）</h2>
+      <h2>第三者サービス</h2>
+      <p>本アプリには、解析・広告・トラッキング目的の第三者 SDK は一切組み込まれていません。</p>
 
-<h3>概要</h3>
-<p>Daily Flow はローカルで動作する飲水記録アプリです。ユーザーの個人データをリモートサーバーに収集・送信・保存することはありません。本アプリはインターネットに接続しません。</p>
+      <h2>子どものプライバシー</h2>
+      <p>本アプリは 13 歳未満の子どもを対象としておらず、子どもの情報を意図的に収集することはありません。</p>
 
-<h3>収集するデータ</h3>
-<p><strong>ありません。</strong>Daily Flow は個人識別情報、利用状況データ、デバイス識別子を一切収集しません。サードパーティ SDK、解析ツール、広告は含まれていません。</p>
+      <h2>お問い合わせ</h2>
+      <p>本ポリシーに関するお問い合わせは <a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a> までご連絡ください。</p>
+    </section>
 
-<h3>ローカル保存</h3>
-<ul>
-  <li>飲水記録、1日の目標量、リマインダー設定はお使いのデバイスのローカルストレージ（iOS UserDefaults）にのみ保存されます。</li>
-  <li>これらのデータは、ご自身のアカウントでの iOS バックアップ（有効な場合は iCloud バックアップ）に含まれることがあります。当方はアクセスできません。</li>
-  <li>アプリをアンインストールすると、本アプリが作成したローカルデータはすべて削除されます。</li>
-</ul>
+    <!-- 한국어 -->
+    <section id="ko">
+      <p>Daily Flow(이하 "본 앱")은 모든 사용자의 개인정보를 존중하며 보호합니다. 본 개인정보처리방침은 본 앱 사용 시 발생하는 데이터를 어떻게 처리하는지 설명합니다.</p>
 
-<h3>Apple ヘルスケア（HealthKit）</h3>
-<ul>
-  <li>「Apple ヘルスケアと同期」を有効にすると、飲水を記録するたびにデバイス上のヘルスケア App にデータを書き込みます。</li>
-  <li>書き込まれたデータはユーザーご本人に帰属し、Apple ヘルスケアが管理し、iOS のシステム権限で保護されます。当方がこのデータのコピーを読み取り・アップロード・取得することは一切ありません。</li>
-  <li>iOS の「設定 → プライバシーとセキュリティ → ヘルスケア → Daily Flow」からいつでも権限を取り消せます。</li>
-</ul>
+      <h2>수집하는 정보</h2>
+      <p>본 앱은 사용자의 개인정보를 능동적으로 수집·업로드·공유하지 않습니다. 본 앱은 인터넷에 연결되지 않으며, 모든 데이터는 사용자의 기기에만 저장됩니다.</p>
 
-<h3>通知</h3>
-<p>通知を許可した場合、設定した時間に基づいてローカルでリマインダーを表示します。リモートプッシュやサーバーは使用しません。</p>
+      <h2>HealthKit 데이터</h2>
+      <ul>
+        <li>"Apple 건강에 동기화"를 활성화한 경우, 본 앱은 음수량(밀리리터)을 "수분" 기록으로 건강 앱에 기록합니다.</li>
+        <li>본 앱은 건강 앱의 어떠한 데이터도 읽지 않습니다.</li>
+        <li>"설정 → 개인정보 보호 및 보안 → 건강 → Daily Flow"에서 언제든지 권한을 취소할 수 있습니다.</li>
+        <li>건강 데이터는 제3자 광고나 마케팅 목적으로 사용되지 않습니다.</li>
+      </ul>
 
-<h3>お子様のプライバシー</h3>
-<p>本アプリは13歳未満のお子様を対象としていません。データを一切収集しないため、お子様を対象としたデータ収集は発生しません。</p>
+      <h2>로컬 저장</h2>
+      <p>음수 기록, 일일 목표, 알림 설정은 iOS UserDefaults를 통해 기기 내에만 저장됩니다. 앱을 삭제하면 해당 데이터도 함께 제거됩니다.</p>
 
-<h3>ポリシーの変更</h3>
-<p>ポリシーを更新する場合は、本ページと「発効日」を更新します。重要な変更についてはアプリ内でお知らせします。</p>
+      <h2>알림</h2>
+      <p>본 앱은 음수를 안내하기 위해 로컬 알림을 사용합니다. 모든 알림은 기기에서 생성되며 서버를 경유하지 않습니다.</p>
 
-<h3>お問い合わせ</h3>
-<p>ご質問・ご要望は次のメールアドレスまで：<a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a></p>
-</section>
+      <h2>제3자 서비스</h2>
+      <p>본 앱에는 분석·광고·추적 목적의 제3자 SDK가 일절 포함되어 있지 않습니다.</p>
 
-<hr>
+      <h2>아동 개인정보</h2>
+      <p>본 앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 의도적으로 수집하지 않습니다.</p>
 
-<!-- ============ 한국어 ============ -->
-<section id="ko" lang="ko">
-<h2>개인정보처리방침 (한국어)</h2>
+      <h2>문의</h2>
+      <p>본 방침에 관한 문의는 <a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a> 으로 연락해 주세요.</p>
+    </section>
 
-<h3>개요</h3>
-<p>Daily Flow는 로컬에서 동작하는 음수 기록 앱입니다. 사용자 데이터를 원격 서버에 수집·전송·저장하지 않으며, 인터넷에 연결되지 않습니다.</p>
+    <div class="meta">
+      <div id="updated">最后更新 · Last updated · 最終更新 · 최종 업데이트: 2026-04-24</div>
+      <div style="margin-top:6px;">© 2026 Daily Flow</div>
+    </div>
+  </div>
 
-<h3>수집하는 데이터</h3>
-<p><strong>없음.</strong> Daily Flow는 개인 식별 정보, 사용 데이터, 기기 식별자를 일절 수집하지 않습니다. 앱에는 타사 SDK, 분석 도구, 광고가 포함되어 있지 않습니다.</p>
-
-<h3>로컬 저장</h3>
-<ul>
-  <li>음수 기록, 일일 목표, 알림 설정은 사용자의 기기 로컬 저장소(iOS UserDefaults)에만 저장됩니다.</li>
-  <li>이 데이터는 사용자의 iOS 백업(iCloud 백업을 활성화한 경우)에 포함될 수 있으며, 사용자 본인의 계정에서 관리됩니다. 본 앱은 접근할 수 없습니다.</li>
-  <li>앱을 삭제하면 본 앱이 생성한 모든 로컬 데이터가 제거됩니다.</li>
-</ul>
-
-<h3>Apple 건강 (HealthKit)</h3>
-<ul>
-  <li>"Apple 건강에 동기화"를 활성화하면, 음수를 기록할 때마다 기기의 건강 앱에 데이터를 기록합니다.</li>
-  <li>해당 데이터는 사용자 본인의 소유이며 Apple 건강이 관리하고 iOS 시스템 권한으로 보호됩니다. 본 앱은 이 데이터의 복사본을 읽거나 업로드하거나 어떤 방식으로도 접근하지 않으며 접근할 수도 없습니다.</li>
-  <li>iOS "설정 → 개인정보 보호 및 보안 → 건강 → Daily Flow"에서 언제든지 권한을 취소할 수 있습니다.</li>
-</ul>
-
-<h3>알림</h3>
-<p>알림 권한을 허용하면 설정한 시간에 기반하여 로컬 리마인더가 표시됩니다. 원격 푸시나 서버는 사용되지 않습니다.</p>
-
-<h3>아동 개인정보</h3>
-<p>본 앱은 13세 미만 아동을 대상으로 하지 않습니다. 데이터를 수집하지 않으므로 아동 대상 데이터 수집도 존재하지 않습니다.</p>
-
-<h3>정책 변경</h3>
-<p>정책이 변경될 경우 본 페이지와 "시행일"을 업데이트합니다. 중대한 변경사항은 앱 내에서 안내합니다.</p>
-
-<h3>문의</h3>
-<p>문의 및 요청은 이메일로 연락해 주세요: <a href="mailto:dakkcoin@gmail.com">dakkcoin@gmail.com</a></p>
-</section>
-
+  <script>
+    const titles = {
+      zh: "隐私政策",
+      en: "Privacy Policy",
+      ja: "プライバシーポリシー",
+      ko: "개인정보처리방침"
+    };
+    const updated = {
+      zh: "最后更新：2026-04-24",
+      en: "Last updated: April 24, 2026",
+      ja: "最終更新：2026年4月24日",
+      ko: "최종 업데이트: 2026-04-24"
+    };
+    const buttons = document.querySelectorAll("nav.lang button");
+    const sections = document.querySelectorAll("section");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        buttons.forEach(b => b.classList.toggle("active", b === btn));
+        sections.forEach(s => s.classList.toggle("active", s.id === lang));
+        document.getElementById("title").textContent = titles[lang];
+        document.getElementById("updated").textContent = updated[lang];
+        document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+      });
+    });
+  </script>
 </body>
 </html>
