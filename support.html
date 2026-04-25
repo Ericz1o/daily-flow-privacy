@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Flow · 技术支持 / Support / サポート / 지원</title>
+  <style>
+    :root {
+      --paper: #f4efe4;
+      --ink: #2b2a26;
+      --pine: #4b6b52;
+      --rule: #d9d1bf;
+      --muted: #6b665b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Noto Serif SC", serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .brand {
+      font-size: 14px;
+      letter-spacing: 0.3em;
+      color: var(--pine);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-weight: 500;
+      font-size: 28px;
+      margin: 0 0 16px;
+      letter-spacing: 0.05em;
+    }
+    nav.lang {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    nav.lang button {
+      background: none;
+      border: 1px solid var(--rule);
+      color: var(--muted);
+      padding: 6px 18px;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      letter-spacing: 0.1em;
+      transition: all 0.2s;
+    }
+    nav.lang button + button { border-left: none; }
+    nav.lang button.active {
+      background: var(--pine);
+      color: var(--paper);
+      border-color: var(--pine);
+    }
+    nav.lang button:hover:not(.active) { color: var(--ink); }
+    section { display: none; }
+    section.active { display: block; }
+    h2 {
+      font-weight: 500;
+      font-size: 18px;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      color: var(--pine);
+    }
+    h3 {
+      font-weight: 500;
+      font-size: 15px;
+      margin-top: 20px;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    p, li { font-size: 15px; color: var(--ink); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .faq-item {
+      margin-bottom: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1px dashed var(--rule);
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      text-align: center;
+    }
+    a { color: var(--pine); text-decoration: none; border-bottom: 1px solid var(--rule); }
+    a:hover { border-bottom-color: var(--pine); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Daily Flow · 每日饮水</div>
+      <h1 id="title">技术支持</h1>
+      <nav class="lang">
+        <button data-lang="zh" class="active">中文</button>
+        <button data-lang="en">English</button>
+        <button data-lang="ja">日本語</button>
+        <button data-lang="ko">한국어</button>
+      </nav>
+    </header>
+
+    <!-- 中文 -->
+    <section id="zh" class="active">
+      <h2>关于 Daily Flow</h2>
+      <p>Daily Flow 是一款简洁的喝水记录应用,帮助你养成每天喝足水的习惯。本应用完全在你的设备本地运行,不联网、不收集任何数据。</p>
+
+      <h2>常见问题</h2>
+
+      <div class="faq-item">
+        <h3>如何快速记录饮水?</h3>
+        <p>打开"今日"页面,在"快速添加"区点击 200ml / 250ml / 300ml / 500ml 中的任一按钮即可。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>如何同步到 Apple 健康?</h3>
+        <p>进入"设置"→"健康集成",打开"启用 Apple 健康"开关,在系统弹窗中允许写入权限。之后每次记录都会自动写入"健康"app 的"水分"项。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>没收到喝水提醒?</h3>
+        <ol>
+          <li>确认 iOS"设置 → 通知 → Daily Flow"中已允许通知</li>
+          <li>检查应用"设置"→"提醒设置"中"启用提醒"已开启</li>
+          <li>检查提醒时段(开始 / 结束时间)是否覆盖当前时间</li>
+        </ol>
+      </div>
+
+      <div class="faq-item">
+        <h3>如何修改每日目标?</h3>
+        <p>"设置"→"饮水设置"→ 拖动"每日目标"滑块即可,范围 500–2000 ml。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>切换语言后界面没变化?</h3>
+        <p>请彻底关闭应用(从应用切换器中上滑划掉)再重新打开,语言变更需要重启应用生效。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>怎样查看 Apple 健康里的数据?</h3>
+        <p>打开"健康"app → 浏览 → 营养 → 水,即可看到 Daily Flow 写入的所有记录。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>如何撤销 Apple 健康授权?</h3>
+        <p>iOS"设置 → 隐私与安全性 → 健康 → Daily Flow"中关闭对应开关。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>如何清空所有记录?</h3>
+        <p>当前版本可通过卸载应用清除全部本地数据。Apple 健康中已写入的记录需在"健康"app 中手动删除。</p>
+      </div>
+
+      <h2>联系我们</h2>
+      <p>仍有问题或建议?欢迎邮件:<a href="mailto:yiouzhang@msn.com">yiouzhang@msn.com</a>(我们会在 1–3 个工作日内回复)</p>
+    </section>
+
+    <!-- English -->
+    <section id="en">
+      <h2>About Daily Flow</h2>
+      <p>Daily Flow is a simple water tracking app that helps you build a daily hydration habit. It runs entirely on your device — no internet, no data collection.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>How do I quickly log water intake?</h3>
+        <p>Open the "Today" tab and tap any of the preset buttons in "Quick Add" (200ml / 250ml / 300ml / 500ml).</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I sync to Apple Health?</h3>
+        <p>Go to Settings → Health Integration → toggle on "Enable Apple Health". Allow write permission in the system dialog. Each entry will then be saved to the Health app under "Water".</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>I'm not receiving reminders.</h3>
+        <ol>
+          <li>Make sure notifications are allowed: iOS Settings → Notifications → Daily Flow</li>
+          <li>In the app, Settings → Reminder Settings → make sure "Enable Reminders" is on</li>
+          <li>Check that the reminder window (start / end time) covers the current time</li>
+        </ol>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I change my daily goal?</h3>
+        <p>Settings → Water Settings → drag the "Daily Goal" slider. The range is 500–2000 ml.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Language change doesn't take effect.</h3>
+        <p>Close the app completely (swipe it away in the app switcher) and reopen it. Language changes require an app restart.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Where can I see my data in Apple Health?</h3>
+        <p>Open the Health app → Browse → Nutrition → Water. All entries written by Daily Flow appear there.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I revoke Apple Health permission?</h3>
+        <p>iOS Settings → Privacy &amp; Security → Health → Daily Flow → toggle off as needed.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I clear all my records?</h3>
+        <p>In the current version, uninstalling the app removes all local data. Entries already written to Apple Health must be deleted manually from the Health app.</p>
+      </div>
+
+      <h2>Contact</h2>
+      <p>Still need help, or have feedback? Email <a href="mailto:yiouzhang@msn.com">yiouzhang@msn.com</a> — we usually reply within 1–3 business days.</p>
+    </section>
+
+    <!-- 日本語 -->
+    <section id="ja">
+      <h2>Daily Flow について</h2>
+      <p>Daily Flow は、毎日の水分補給習慣をサポートするシンプルな飲水記録アプリです。すべての処理はお使いのデバイス内で完結し、インターネット接続もデータ収集も行いません。</p>
+
+      <h2>よくあるご質問</h2>
+
+      <div class="faq-item">
+        <h3>飲水量を素早く記録するには?</h3>
+        <p>「今日」タブを開き、「クイック追加」エリアの 200ml / 250ml / 300ml / 500ml ボタンのいずれかをタップしてください。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Apple ヘルスケアに同期するには?</h3>
+        <p>「設定」→「ヘルスケア連携」→「Apple ヘルスケアと同期」をオンにし、システムダイアログで書き込み権限を許可してください。以降、記録するたびに「ヘルスケア」App の「水分」項目に自動保存されます。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>リマインダーが届きません。</h3>
+        <ol>
+          <li>iOS「設定 → 通知 → Daily Flow」で通知が許可されているかご確認ください</li>
+          <li>アプリ内「設定」→「リマインダー設定」→「リマインダーを有効化」がオンになっているかご確認ください</li>
+          <li>リマインダー時間帯(開始 / 終了時刻)が現在時刻を含むかご確認ください</li>
+        </ol>
+      </div>
+
+      <div class="faq-item">
+        <h3>1 日の目標量を変更するには?</h3>
+        <p>「設定」→「飲水設定」→「1 日の目標量」スライダーで調整できます(500〜2000 ml)。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>言語を変更しても表示が変わりません。</h3>
+        <p>App スイッチャーからアプリを完全に終了し、再起動してください。言語の変更にはアプリの再起動が必要です。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Apple ヘルスケアでデータを確認するには?</h3>
+        <p>「ヘルスケア」App → ブラウズ → 栄養 → 水分、で Daily Flow が書き込んだ記録をご確認いただけます。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Apple ヘルスケアの権限を取り消すには?</h3>
+        <p>iOS「設定 → プライバシーとセキュリティ → ヘルスケア → Daily Flow」で該当のスイッチをオフにしてください。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>記録をすべて消すには?</h3>
+        <p>現在のバージョンでは、アプリを削除するとローカルデータがすべて削除されます。ヘルスケア App に書き込まれた記録は、ヘルスケア App から手動で削除してください。</p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>解決しないご質問やご要望は <a href="mailto:yiouzhang@msn.com">yiouzhang@msn.com</a> までご連絡ください(通常 1〜3 営業日以内に返信いたします)。</p>
+    </section>
+
+    <!-- 한국어 -->
+    <section id="ko">
+      <h2>Daily Flow 소개</h2>
+      <p>Daily Flow는 매일의 수분 섭취 습관을 도와주는 간결한 음수 기록 앱입니다. 모든 처리는 사용자의 기기 내에서만 이루어지며, 인터넷 연결이나 데이터 수집을 하지 않습니다.</p>
+
+      <h2>자주 묻는 질문</h2>
+
+      <div class="faq-item">
+        <h3>음수량을 빠르게 기록하려면?</h3>
+        <p>"오늘" 탭을 열고 "빠른 추가" 영역의 200ml / 250ml / 300ml / 500ml 버튼 중 하나를 누르세요.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Apple 건강에 동기화하려면?</h3>
+        <p>"설정" → "건강 연동" → "Apple 건강에 동기화"를 켜고, 시스템 대화상자에서 쓰기 권한을 허용하세요. 이후 모든 기록이 "건강" 앱의 "수분" 항목에 자동 저장됩니다.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>알림이 오지 않습니다.</h3>
+        <ol>
+          <li>iOS "설정 → 알림 → Daily Flow"에서 알림이 허용되어 있는지 확인하세요</li>
+          <li>앱 내 "설정" → "알림 설정" → "알림 활성화"가 켜져 있는지 확인하세요</li>
+          <li>알림 시간대(시작 / 종료)가 현재 시간을 포함하는지 확인하세요</li>
+        </ol>
+      </div>
+
+      <div class="faq-item">
+        <h3>일일 목표량을 변경하려면?</h3>
+        <p>"설정" → "음수 설정" → "일일 목표" 슬라이더로 조정하세요(500~2000ml).</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>언어를 바꾸어도 화면이 그대로입니다.</h3>
+        <p>앱 전환기에서 앱을 완전히 종료한 뒤 다시 여세요. 언어 변경은 앱 재시작이 필요합니다.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Apple 건강에서 데이터를 보려면?</h3>
+        <p>"건강" 앱 → 둘러보기 → 영양 → 수분에서 Daily Flow가 기록한 모든 데이터를 확인할 수 있습니다.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Apple 건강 권한을 취소하려면?</h3>
+        <p>iOS "설정 → 개인정보 보호 및 보안 → 건강 → Daily Flow"에서 해당 스위치를 끄세요.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>모든 기록을 삭제하려면?</h3>
+        <p>현재 버전에서는 앱을 삭제하면 로컬 데이터가 모두 제거됩니다. Apple 건강에 이미 기록된 데이터는 건강 앱에서 직접 삭제해 주세요.</p>
+      </div>
+
+      <h2>문의</h2>
+      <p>해결되지 않는 문제나 의견이 있으시면 <a href="mailto:yiouzhang@msn.com">yiouzhang@msn.com</a> 으로 연락 주세요(보통 영업일 기준 1~3일 이내 답변드립니다).</p>
+    </section>
+
+    <div class="meta">
+      <div>
+        <a href="index.html">隐私政策 · Privacy · プライバシー · 개인정보</a>
+      </div>
+      <div style="margin-top:12px;">© 2026 Daily Flow</div>
+    </div>
+  </div>
+
+  <script>
+    const titles = {
+      zh: "技术支持",
+      en: "Support",
+      ja: "サポート",
+      ko: "지원"
+    };
+    const buttons = document.querySelectorAll("nav.lang button");
+    const sections = document.querySelectorAll("section");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        buttons.forEach(b => b.classList.toggle("active", b === btn));
+        sections.forEach(s => s.classList.toggle("active", s.id === lang));
+        document.getElementById("title").textContent = titles[lang];
+        document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+      });
+    });
+  </script>
+</body>
+</html>
